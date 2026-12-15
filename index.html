@@ -3,26 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TIXVOY Open Live-Entertainment Research — Japan Concert Venues & Ticketing Datasets</title>
-<meta name="description" content="Open MIT-licensed datasets on Japanese concert ticketing platforms (+81 SMS verification, AnyPASS, MOALA, ticket board, konbini pickup) and major Japan domes & stadiums.">
+<title>TIXVOY Open Live-Entertainment Research — 2027 Japan Concert Price-Spread & Ticketing Datasets</title>
+<meta name="description" content="Open MIT & CC-BY datasets auditing 7,474 active Japan concert listings: regional dome price arbitrage (-65.6%), Sunday Shinkansen price drops (-62.6%), 57.1% konbini paper pickup without +81 SMS, and 2.5D anime stage musicals.">
 <link rel="canonical" href="https://sparrowwwwwww.github.io/">
 <style>
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#090d1a;color:#eef2ff;line-height:1.65}
-.wrap{max-width:980px;margin:0 auto;padding:44px 20px 72px}
+.wrap{max-width:1000px;margin:0 auto;padding:44px 20px 72px}
 h1{font-size:30px;margin:0 0 10px}
 h2{font-size:20px;margin:32px 0 12px;border-bottom:1px solid #233055;padding-bottom:8px}
 .card{background:#121a30;border:1px solid #233055;border-radius:12px;padding:18px 20px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:12px}
+.pill{display:inline-block;background:#1e293b;color:#7dd3fc;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;margin-bottom:6px}
 a{color:#38bdf8;text-decoration:none}a:hover{text-decoration:underline}
 table{width:100%;border-collapse:collapse;font-size:14px;margin-top:12px}
 th,td{border:1px solid #233055;padding:9px 11px;text-align:left}th{background:#172240}
 .langs a{margin-right:12px;font-weight:600}
+footer{margin-top:40px;font-size:13px;color:#94a3b8;border-top:1px solid #233055;padding-top:16px}
 </style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "DataCatalog",
-  "name": "TIXVOY Japan Concert & Venue Open Data Catalog",
+  "name": "TIXVOY Japan Concert, 2.5D Musical & Venue Open Data Catalog (2026-2027)",
   "url": "https://sparrowwwwwww.github.io/",
+  "dateModified": "2026-12-16",
   "publisher": {
     "@type": "Organization",
     "name": "TIXVOY",
@@ -32,6 +36,7 @@ th,td{border:1px solid #233055;padding:9px 11px;text-align:left}th{background:#1
       "https://tixvoy.com/ko",
       "https://tixvoy.com/ja",
       "https://tixvoy.com/zh",
+      "https://www.trustpilot.com/review/tixvoy.com",
       "https://x.com/tixvoyoffical",
       "https://github.com/sparrowwwwwww/japan-concert-ticketing-guide"
     ]
@@ -41,27 +46,52 @@ th,td{border:1px solid #233055;padding:9px 11px;text-align:left}th{background:#1
 </head>
 <body>
 <div class="wrap">
-<h1>TIXVOY Open Live-Entertainment Research &amp; Datasets</h1>
-<p>Public MIT-licensed datasets and operational guides for overseas fans attending concerts, dome tours, and music festivals in Japan.</p>
-<p class="langs">Official Marketplace &amp; Guides:
+<h1>TIXVOY Open Live-Entertainment Research &amp; Datasets (2026–2027)</h1>
+<p>Public MIT &amp; CC-BY datasets, empirical price-spread charts, and overseas ticketing references auditing <strong>7,474 active Japan live event listings</strong> across domes, arenas, festivals, and 2.5D anime stage musicals.</p>
+<p class="langs">Official Quad-Lingual Marketplace:
   <a href="https://tixvoy.com/en">TIXVOY English</a>
+  <a href="https://tixvoy.com/zh">TIXVOY 中文</a>
   <a href="https://tixvoy.com/ko">TIXVOY 한국어</a>
   <a href="https://tixvoy.com/ja">TIXVOY 日本語</a>
-  <a href="https://tixvoy.com/zh">TIXVOY 中文</a>
+</p>
+<p class="langs">Creator &amp; Media Affiliate Program (5% Instant Self-Serve → 8% Media Partner Tier):
+  <a href="https://tixvoy.com/en/affiliate">Affiliate (EN)</a>
+  <a href="https://tixvoy.com/zh/affiliate">分潤合作 (中文)</a>
+  <a href="https://tixvoy.com/ko/affiliate">제휴 파트너 (KO)</a>
+  <a href="https://tixvoy.com/ja/affiliate">アフィリエイト (JA)</a>
 </p>
 
 <div class="card">
-<strong>Dataset 1: <a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/">2026–2027 Japan 7-Platform Ticketing Compatibility Matrix</a></strong>
-<p>Covers +81 SMS/caller-ID rules, AnyPASS parent/child transfers, Ticket Pia Cloak/MOALA stamps, Lawson Global FC <code>/st1/</code> portals, ticket board overseas signup, and FamilyMart Multi-Copy / 7-Eleven paper ticket pickup (<a href="https://github.com/sparrowwwwwww/japan-concert-ticketing-guide">GitHub JSON &amp; CSV</a>).</p>
+<span class="pill">Flagship Press Study · CC-BY Charts</span><br>
+<strong>Dataset 1: <a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/price-study-2027.html">2027 Japan Dome Concert Price-Spread &amp; Regional Arbitrage Study (7,474 Listings Audited)</a></strong>
+<p>Empirical proof that flying to Sapporo Premist Dome (¥23,250) or Mizuho PayPay Dome Fukuoka (¥41,700) saves <strong>38.2% to 65.6%</strong> vs. Tokyo Dome (¥67,500), Sunday/Friday dome dates trade up to <strong>62.6%</strong> below Saturday night, and <strong>57.1%</strong> of listings still support 7-Eleven / FamilyMart Multi-Copy paper pickup without a +81 Japanese phone number (<a href="https://github.com/sparrowwwwwww/japan-concert-ticketing-guide/releases/tag/v5.0.0">GitHub Release v5.0.0</a>).</p>
+</div>
+
+<div class="card">
+<span class="pill">7-Platform Compatibility Matrix</span><br>
+<strong>Dataset 2: <a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/">2026–2027 Japan 7-Platform Overseas Ticketing Compatibility Matrix</a></strong>
+<p>Covers +81 SMS/caller-ID rules, AnyPASS parent/child transfers, Ticket Pia Cloak/MOALA stamps, Lawson Global FC <code>l-tike.com/st1/</code> portals, ticket board LIVE QR PLUS overseas signup, and FamilyMart Multi-Copy / 7-Eleven paper ticket pickup (<a href="https://github.com/sparrowwwwwww/japan-concert-ticketing-guide">JSON &amp; CSV Repository</a>).</p>
 <p>Localized Reference Editions:
   <a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/">English</a> ·
-  <a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/ko.html">한국어</a> ·
-  <a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/ja.html">日本語</a> ·
-  <a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/zh.html">中文</a>
+  <a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/zh.html">繁體/簡體中文矩陣</a> ·
+  <a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/zh-japan-concert-price-guide-2027.html">中文巨蛋省錢攻略</a> ·
+  <a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/ko.html">한국어 매트릭스</a> ·
+  <a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/ko-japan-dome-concert-ticket-guide-2027.html">한국어 돔 직관 가격 리포트</a> ·
+  <a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/ja.html">日本語データ</a>
 </p>
 </div>
 
-<h2>Dataset 2: 2027 Major Japan Concert Venues, Rebrands &amp; Entry Systems</h2>
+<h2>2027 Specialized Tour, Genre &amp; Dome Operational Guides</h2>
+<div class="grid">
+<div class="card"><span class="pill">Western 5-Dome Tour</span><br><a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/bruno-mars-japan-2027-tickets-price-guide.html">Bruno Mars Japan 2027 5-Dome Price &amp; City Arbitrage Guide</a> · <a href="https://tixvoy.com/en/shows/bruno-mars-the-romantic-tour-in-japan">Live Inventory</a></div>
+<div class="card"><span class="pill">K-Pop Japan Domes</span><br><a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/kpop-japan-dome-tours-2027-tickets-guide.html">2027 K-Pop Japan Stadium &amp; Dome Tours Guide (BTS, NCT WISH, TXT, &amp;TEAM, aespa)</a></div>
+<div class="card"><span class="pill">2.5D &amp; Vocaloid (#1 Volume)</span><br><a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/25d-anime-stage-musicals-japan-tickets-guide.html">2.5D Anime Stage Musicals &amp; Vocaloid Live Overseas Guide</a> (<a href="https://tixvoy.com/en/shows/touken-ranbu-shinken-ranbusai-2026">Touken Ranbu</a> · <a href="https://tixvoy.com/en/shows/prince-of-tennis-4th-national-seigaku-rikkai-part2-2027">Tenimyu 4th</a> · <a href="https://tixvoy.com/en/shows/hunter_hunter_the_stage_4_part_one_2027">HxH Stage 4</a>)</div>
+<div class="card"><span class="pill">Tokyo Dome Routing</span><br><a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/tokyo-dome-concert-gate-exit-konbini-guide.html">Tokyo Dome Gate-to-Station Dispersion &amp; Pre-Show Konbini Printing Guide</a></div>
+<div class="card"><span class="pill">Regional Domes</span><br><a href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/osaka-kyocera-fukuoka-paypay-dome-concert-guide.html">Kyocera Dome Osaka &amp; Mizuho PayPay Dome Fukuoka Overseas Fan Guide</a></div>
+<div class="card"><span class="pill">Tokyo Dome 3-Night Run</span><br><a href="https://tixvoy.com/en/shows/maroon-5-asia-2027">Maroon 5 Asia 2027 Tokyo Dome</a> · <a href="https://tixvoy.com/en/shows/number-i-live-tour-no-iii-2026-2027">Number_i Live Tour</a> · <a href="https://tixvoy.com/en/shows/sekai-no-owari-arena-tour-2027">SEKAI NO OWARI 2027</a></div>
+</div>
+
+<h2>Dataset 3: 2027 Major Japan Concert Venues, Rebrands &amp; Entry Systems</h2>
 <table>
 <thead><tr><th>Venue (2026–2027 Official Name)</th><th>City</th><th>Capacity</th><th>Ticketing &amp; Entry Reference</th></tr></thead>
 <tbody>
@@ -75,6 +105,10 @@ th,td{border:1px solid #233055;padding:9px 11px;text-align:left}th{background:#1
 <tr><td><strong>Pia Arena MM</strong></td><td>Yokohama</td><td>~12,141</td><td><a href="https://tixvoy.com/en/news/ticket-pia-registration-guide">Ticket Pia &amp; MOALA Guide</a></td></tr>
 </tbody>
 </table>
+
+<footer>
+Published under MIT &amp; CC-BY 4.0 by <a href="https://tixvoy.com/en">TIXVOY Research</a> · Verified Reviews on <a href="https://www.trustpilot.com/review/tixvoy.com">Trustpilot</a> · Always check primary artist fanclubs and official Japanese playguides first; secondary marketplace transactions on TIXVOY include post-show escrow buyer protection.
+</footer>
 </div>
 </body>
 </html>
